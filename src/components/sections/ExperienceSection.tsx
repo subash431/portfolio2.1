@@ -1,52 +1,61 @@
 import { motion } from 'framer-motion';
-import { Briefcase, GraduationCap, Building2, Users } from 'lucide-react';
+import { Calendar, MapPin, Building2 } from 'lucide-react';
 
 const experiences = [
   {
-    title: 'Founder & Lead Developer',
-    company: 'Digital Agency',
-    period: '2022 - Present',
-    type: 'Entrepreneurship',
-    icon: Building2,
-    description: 'Founded a digital solutions agency delivering web development, SEO optimization, and social media marketing services to diverse clients.',
+    title: 'Graphic Designer / Web Designer',
+    company: 'Primate Labs',
+    location: 'Toronto, ON',
+    period: 'Feb 2024 – Present',
+    type: 'Full-time',
+    description: 'Creating impactful visual designs and web solutions for tech products.',
     achievements: [
-      'Delivered 30+ client projects ranging from e-commerce to portfolio sites',
-      'Implemented SEO strategies resulting in 200%+ traffic growth for clients',
-      'Built and managed social media presence for multiple brands',
+      'Designed marketing banners, promotional graphics, and social media assets',
+      'Collaborated with marketing teams to align visuals with brand strategy',
+      'Managed multiple design projects under tight deadlines',
+      'Created responsive web visuals and UI components',
     ],
+    color: 'from-primary to-cyan-400',
   },
   {
-    title: 'Web Development Intern',
-    company: 'CodSoft Company',
-    period: '2023',
-    type: 'Internship',
-    icon: Briefcase,
-    description: 'Contributed to full-stack web development projects, gaining hands-on experience with modern frameworks and agile methodologies.',
+    title: 'Graphic Designer / Visual Marketing Support',
+    company: "Allan's Pastry Shop",
+    location: 'Scarborough, ON',
+    period: 'Sept 2023 – Jan 2024',
+    type: 'Part-time',
+    description: 'Handled all visual marketing materials for a local bakery business.',
     achievements: [
-      'Developed responsive UI components using React and Tailwind CSS',
-      'Collaborated with senior developers on API integration',
-      'Participated in code reviews and agile sprint planning',
+      'Created posters, signage, menus, and social media content',
+      'Maintained consistent branding across print and digital platforms',
+      'Designed seasonal promotional campaigns',
+      'Increased social media engagement through visual content',
     ],
+    color: 'from-pink-500 to-rose-400',
   },
   {
-    title: 'Course Instructor',
-    company: 'Tech Training Academy',
-    period: '2022 - 2023',
-    type: 'Teaching',
-    icon: GraduationCap,
-    description: 'Taught programming fundamentals and web development to aspiring developers, creating comprehensive curriculum and mentoring students.',
+    title: 'Front-End Software Engineer (Design-Focused)',
+    company: 'Encoder Inc. Pvt. Ltd.',
+    location: 'Nepal',
+    period: 'Jan 2020 – Jan 2022',
+    type: 'Full-time',
+    description: 'Built visually engaging, responsive user interfaces for web applications.',
     achievements: [
-      'Taught C, C++, Python, and Web Development to 100+ students',
-      'Developed cybersecurity awareness training modules',
-      'Mentored students in building portfolio projects',
+      'Built responsive user interfaces using modern web technologies',
+      'Converted design mockups into clean, performant web layouts',
+      'Collaborated with backend developers on API integration',
+      'Optimized website performance and user experience',
     ],
+    color: 'from-secondary to-purple-400',
   },
 ];
 
 const ExperienceSection = () => {
   return (
-    <section id="experience" className="section-padding">
-      <div className="container-custom">
+    <section id="experience" className="section-padding relative overflow-hidden">
+      {/* Background */}
+      <div className="absolute inset-0 bg-gradient-to-b from-card/30 via-transparent to-card/30" />
+      
+      <div className="container-custom relative z-10">
         {/* Section Header */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -59,82 +68,80 @@ const ExperienceSection = () => {
             Work <span className="gradient-text">Experience</span>
           </h2>
           <p className="text-muted-foreground max-w-2xl mx-auto text-lg">
-            A journey of continuous learning, teaching, and building impactful digital solutions
+            My professional journey in design and development
           </p>
         </motion.div>
 
         {/* Timeline */}
-        <div className="relative">
-          {/* Timeline Line */}
-          <div className="absolute left-8 md:left-1/2 top-0 bottom-0 w-px bg-gradient-to-b from-primary via-secondary to-transparent hidden sm:block" />
+        <div className="relative max-w-4xl mx-auto">
+          {/* Timeline line */}
+          <div className="absolute left-0 md:left-1/2 top-0 bottom-0 w-px bg-gradient-to-b from-primary via-secondary to-primary" />
 
-          {/* Experience Items */}
-          <div className="space-y-12">
-            {experiences.map((exp, index) => (
-              <motion.div
-                key={index}
-                initial={{ opacity: 0, y: 50 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, margin: "-100px" }}
-                transition={{ duration: 0.6, delay: index * 0.2 }}
-                className={`relative flex flex-col md:flex-row gap-8 ${
-                  index % 2 === 0 ? 'md:flex-row' : 'md:flex-row-reverse'
-                }`}
-              >
-                {/* Timeline Node */}
-                <div className="absolute left-8 md:left-1/2 transform -translate-x-1/2 hidden sm:block">
-                  <motion.div
-                    initial={{ scale: 0 }}
-                    whileInView={{ scale: 1 }}
-                    viewport={{ once: true }}
-                    transition={{ delay: index * 0.2 + 0.3 }}
-                    className="w-4 h-4 rounded-full bg-gradient-to-r from-primary to-secondary shadow-lg shadow-primary/30"
-                  />
-                </div>
+          {experiences.map((exp, index) => (
+            <motion.div
+              key={exp.title + exp.company}
+              initial={{ opacity: 0, x: index % 2 === 0 ? -50 : 50 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true, margin: "-100px" }}
+              transition={{ duration: 0.6, delay: index * 0.2 }}
+              className={`relative flex items-center mb-12 ${
+                index % 2 === 0 ? 'md:flex-row' : 'md:flex-row-reverse'
+              }`}
+            >
+              {/* Timeline dot */}
+              <div className="absolute left-0 md:left-1/2 transform -translate-x-1/2 z-10">
+                <motion.div
+                  whileHover={{ scale: 1.2 }}
+                  className={`w-4 h-4 rounded-full bg-gradient-to-r ${exp.color} shadow-lg shadow-primary/30`}
+                />
+              </div>
 
-                {/* Content Card */}
-                <div className={`flex-1 ${index % 2 === 0 ? 'md:pr-12' : 'md:pl-12'} sm:ml-16 md:ml-0`}>
-                  <motion.div
-                    whileHover={{ scale: 1.02 }}
-                    className="glass-card rounded-2xl p-6 hover:shadow-lg hover:shadow-primary/10 transition-all duration-300"
-                  >
-                    {/* Header */}
-                    <div className="flex items-start gap-4 mb-4">
-                      <div className="p-3 rounded-xl bg-gradient-to-br from-primary to-secondary shadow-lg">
-                        <exp.icon className="w-6 h-6 text-primary-foreground" />
-                      </div>
-                      <div className="flex-1">
-                        <div className="flex flex-wrap items-center gap-2 mb-1">
-                          <span className="px-3 py-1 text-xs font-medium bg-primary/20 text-primary rounded-full">
-                            {exp.type}
-                          </span>
-                          <span className="text-sm text-muted-foreground">{exp.period}</span>
-                        </div>
-                        <h3 className="text-xl font-bold text-foreground">{exp.title}</h3>
-                        <p className="text-primary font-medium">{exp.company}</p>
-                      </div>
-                    </div>
+              {/* Content */}
+              <div className={`w-full md:w-1/2 ${index % 2 === 0 ? 'md:pr-12 pl-8 md:pl-0' : 'md:pl-12 pl-8'}`}>
+                <motion.div
+                  whileHover={{ y: -5 }}
+                  className="glass-card rounded-2xl p-6 hover:shadow-xl transition-all duration-300"
+                >
+                  {/* Header */}
+                  <div className="flex items-center gap-2 mb-4">
+                    <span className={`px-3 py-1 rounded-full text-xs font-medium bg-gradient-to-r ${exp.color} text-primary-foreground`}>
+                      {exp.type}
+                    </span>
+                  </div>
 
-                    {/* Description */}
-                    <p className="text-muted-foreground mb-4">{exp.description}</p>
+                  {/* Title & Company */}
+                  <h3 className="text-xl font-bold text-foreground mb-1">{exp.title}</h3>
+                  <div className="flex flex-wrap items-center gap-3 text-sm text-muted-foreground mb-3">
+                    <span className="flex items-center gap-1">
+                      <Building2 className="w-4 h-4" />
+                      {exp.company}
+                    </span>
+                    <span className="flex items-center gap-1">
+                      <MapPin className="w-4 h-4" />
+                      {exp.location}
+                    </span>
+                  </div>
+                  <div className="flex items-center gap-1 text-sm text-primary mb-4">
+                    <Calendar className="w-4 h-4" />
+                    {exp.period}
+                  </div>
 
-                    {/* Achievements */}
-                    <ul className="space-y-2">
-                      {exp.achievements.map((achievement, i) => (
-                        <li key={i} className="flex items-start gap-2 text-sm text-muted-foreground">
-                          <span className="w-1.5 h-1.5 rounded-full bg-primary mt-2 flex-shrink-0" />
-                          {achievement}
-                        </li>
-                      ))}
-                    </ul>
-                  </motion.div>
-                </div>
+                  {/* Description */}
+                  <p className="text-muted-foreground mb-4">{exp.description}</p>
 
-                {/* Spacer for opposite side */}
-                <div className="hidden md:block flex-1" />
-              </motion.div>
-            ))}
-          </div>
+                  {/* Achievements */}
+                  <ul className="space-y-2">
+                    {exp.achievements.map((achievement, i) => (
+                      <li key={i} className="flex items-start gap-2 text-sm text-muted-foreground">
+                        <span className={`w-1.5 h-1.5 rounded-full mt-2 bg-gradient-to-r ${exp.color} flex-shrink-0`} />
+                        {achievement}
+                      </li>
+                    ))}
+                  </ul>
+                </motion.div>
+              </div>
+            </motion.div>
+          ))}
         </div>
       </div>
     </section>

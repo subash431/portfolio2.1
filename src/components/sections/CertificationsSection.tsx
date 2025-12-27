@@ -3,36 +3,28 @@ import { Award, ExternalLink, Calendar, Building } from 'lucide-react';
 
 const certifications = [
   {
-    title: 'React.js Complete Guide',
-    issuer: 'Udemy',
+    title: 'CompTIA A+',
+    issuer: 'CompTIA',
     date: '2023',
-    credential: 'UC-XXXXX',
-    skills: ['React Hooks', 'Redux', 'React Router', 'Context API'],
+    credential: 'COMP001-XXXXX',
+    skills: ['Hardware', 'Networking', 'Troubleshooting', 'Security'],
     color: 'from-primary to-cyan-400',
   },
   {
-    title: 'Full Stack Web Development',
-    issuer: 'Coursera',
+    title: 'Google Web Development',
+    issuer: 'Google',
     date: '2023',
-    credential: 'CERT-XXXXX',
-    skills: ['Node.js', 'Express', 'MongoDB', 'REST APIs'],
+    credential: 'GOOGLE-XXXXX',
+    skills: ['HTML5', 'CSS3', 'JavaScript', 'Responsive Design'],
     color: 'from-secondary to-purple-400',
   },
   {
-    title: 'Responsive Web Design',
-    issuer: 'freeCodeCamp',
-    date: '2022',
-    credential: 'FCC-XXXXX',
-    skills: ['HTML5', 'CSS3', 'Flexbox', 'CSS Grid'],
-    color: 'from-green-500 to-emerald-400',
-  },
-  {
-    title: 'JavaScript Algorithms',
-    issuer: 'freeCodeCamp',
-    date: '2022',
-    credential: 'FCC-XXXXX',
-    skills: ['ES6+', 'Data Structures', 'Algorithms', 'Problem Solving'],
-    color: 'from-orange-500 to-amber-400',
+    title: 'React.js & Full Stack Development',
+    issuer: 'Udemy',
+    date: '2024',
+    credential: 'UC-XXXXX',
+    skills: ['React Hooks', 'Redux', 'Node.js', 'REST APIs'],
+    color: 'from-pink-500 to-rose-400',
   },
 ];
 
@@ -67,7 +59,7 @@ const CertificationsSection = () => {
             <span className="gradient-text">Certifications</span>
           </h2>
           <p className="text-muted-foreground max-w-2xl mx-auto text-lg">
-            Continuous learning and professional development through industry-recognized certifications
+            Professional credentials and continuous learning achievements
           </p>
         </motion.div>
 
@@ -77,7 +69,7 @@ const CertificationsSection = () => {
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true, margin: "-100px" }}
-          className="grid md:grid-cols-2 gap-6"
+          className="grid md:grid-cols-2 lg:grid-cols-3 gap-6"
         >
           {certifications.map((cert, index) => (
             <motion.div
@@ -97,7 +89,7 @@ const CertificationsSection = () => {
                       <Award className="w-6 h-6 text-primary-foreground" />
                     </div>
                     <div className="flex-1 min-w-0">
-                      <h3 className="text-lg font-bold text-foreground truncate">{cert.title}</h3>
+                      <h3 className="text-lg font-bold text-foreground">{cert.title}</h3>
                       <div className="flex items-center gap-2 text-sm text-muted-foreground mt-1">
                         <Building className="w-4 h-4" />
                         <span>{cert.issuer}</span>

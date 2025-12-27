@@ -1,7 +1,6 @@
 import { motion } from 'framer-motion';
 import { 
-  Globe, Search, Share2, TrendingUp, 
-  Code2, ShoppingCart, Palette, Rocket
+  Globe, Search, Share2, Palette
 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 
@@ -9,32 +8,32 @@ const services = [
   {
     icon: Globe,
     title: 'Web Development',
-    description: 'Custom websites tailored to your needs, from landing pages to complex web applications.',
-    features: ['Dynamic Websites', 'E-commerce Solutions', 'Custom Business Sites', 'API Integration'],
+    description: 'Custom websites tailored to your needs, from portfolios to complex web applications.',
+    features: ['Custom Portfolios', 'Business Websites', 'UI-Focused Web Apps', 'Responsive Design'],
     color: 'from-primary to-cyan-400',
-    price: 'From $500',
+    price: 'Custom Quote',
+  },
+  {
+    icon: Palette,
+    title: 'Graphic & Brand Design',
+    description: 'Create stunning visuals that communicate your brand message effectively.',
+    features: ['Logo Design', 'Posters & Banners', 'Digital & Print Assets', 'Brand Identity'],
+    color: 'from-pink-500 to-rose-400',
+    price: 'Custom Quote',
   },
   {
     icon: Search,
-    title: 'SEO Optimization',
+    title: 'SEO & Digital Presence',
     description: 'Boost your online visibility and rank higher on search engines with proven strategies.',
-    features: ['On-Page SEO', 'Keyword Research', 'Technical SEO', 'Ranking Strategy'],
+    features: ['On-Page SEO', 'Keyword Optimization', 'Visual Branding', 'Ranking Strategy'],
     color: 'from-secondary to-purple-400',
-    price: 'From $200/mo',
+    price: 'Custom Quote',
   },
   {
     icon: Share2,
-    title: 'Social Media',
-    description: 'Grow your brand presence with strategic content and community management.',
-    features: ['Content Strategy', 'Social Management', 'Analytics Reports', 'Engagement Growth'],
-    color: 'from-pink-500 to-rose-400',
-    price: 'From $300/mo',
-  },
-  {
-    icon: TrendingUp,
-    title: 'Digital Marketing',
-    description: 'Comprehensive marketing solutions to grow your business and reach target audiences.',
-    features: ['Brand Strategy', 'Ad Campaigns', 'Email Marketing', 'Conversion Optimization'],
+    title: 'Social Media & Marketing Design',
+    description: 'Grow your brand presence with strategic content and engaging visuals.',
+    features: ['Content Visuals', 'Campaign Creatives', 'Social Media Assets', 'Analytics-Ready Design'],
     color: 'from-orange-500 to-amber-400',
     price: 'Custom Quote',
   },
@@ -71,7 +70,7 @@ const ServicesSection = () => {
             My <span className="gradient-text">Services</span>
           </h2>
           <p className="text-muted-foreground max-w-2xl mx-auto text-lg">
-            Comprehensive digital solutions to help your business thrive in the online world
+            Comprehensive design and development solutions to help your business thrive
           </p>
         </motion.div>
 
