@@ -4,55 +4,55 @@ import { Button } from '@/components/ui/button';
 
 const projects = [
   {
-    title: 'E-Commerce Platform',
-    description: 'A fully responsive e-commerce website with cart functionality, payment integration, and admin dashboard.',
-    image: 'https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=600&h=400&fit=crop',
-    tags: ['React', 'Node.js', 'MongoDB', 'Stripe'],
-    github: '#',
-    live: '#',
-    featured: true,
-  },
-  {
-    title: 'Portfolio Website',
-    description: 'Modern developer portfolio with smooth animations, dark theme, and responsive design.',
+    title: 'Portfolio Website Design',
+    description: 'A modern, animated portfolio showcasing creative work with smooth transitions and glassmorphism effects.',
     image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=400&fit=crop',
-    tags: ['Next.js', 'Tailwind CSS', 'Framer Motion'],
+    tags: ['React', 'Tailwind CSS', 'Framer Motion', 'Figma'],
     github: '#',
     live: '#',
     featured: true,
   },
   {
-    title: 'Task Management App',
-    description: 'Productivity app with drag-and-drop functionality, team collaboration, and real-time updates.',
-    image: 'https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=600&h=400&fit=crop',
-    tags: ['React', 'Firebase', 'Tailwind CSS'],
+    title: 'E-Commerce UI Design',
+    description: 'Complete UI/UX design for an e-commerce platform with product pages, cart, and checkout flow.',
+    image: 'https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=600&h=400&fit=crop',
+    tags: ['Figma', 'Adobe XD', 'UI/UX', 'Responsive'],
     github: '#',
     live: '#',
-    featured: false,
+    featured: true,
   },
   {
     title: 'Restaurant Website',
-    description: 'Elegant restaurant website with online reservations, menu showcase, and location integration.',
+    description: 'Elegant restaurant website with online menu, reservations, and location integration.',
     image: 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=600&h=400&fit=crop',
-    tags: ['HTML', 'CSS', 'JavaScript', 'PHP'],
+    tags: ['HTML', 'CSS', 'JavaScript', 'Bootstrap'],
     github: '#',
     live: '#',
     featured: false,
   },
   {
-    title: 'Weather Dashboard',
-    description: 'Real-time weather application with location detection, forecasts, and beautiful visualizations.',
-    image: 'https://images.unsplash.com/photo-1504608524841-42fe6f032b4b?w=600&h=400&fit=crop',
-    tags: ['React', 'OpenWeather API', 'Chart.js'],
+    title: 'Brand Identity Design',
+    description: 'Complete brand identity package including logo, color palette, typography, and brand guidelines.',
+    image: 'https://images.unsplash.com/photo-1634942537034-2531766767d1?w=600&h=400&fit=crop',
+    tags: ['Illustrator', 'Photoshop', 'Branding', 'Print'],
     github: '#',
     live: '#',
     featured: false,
   },
   {
-    title: 'Blog Platform',
-    description: 'Full-featured blog with markdown support, user authentication, and comment system.',
+    title: 'Marketing Campaign Designs',
+    description: 'Social media graphics, banners, and promotional materials for marketing campaigns.',
+    image: 'https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=600&h=400&fit=crop',
+    tags: ['Photoshop', 'Illustrator', 'Social Media', 'Marketing'],
+    github: '#',
+    live: '#',
+    featured: false,
+  },
+  {
+    title: 'Responsive Business Website',
+    description: 'Mobile-first responsive website for a local business with contact forms and service pages.',
     image: 'https://images.unsplash.com/photo-1499750310107-5fef28a66643?w=600&h=400&fit=crop',
-    tags: ['Next.js', 'Prisma', 'PostgreSQL'],
+    tags: ['React', 'Tailwind CSS', 'Responsive', 'SEO'],
     github: '#',
     live: '#',
     featured: false,
@@ -90,7 +90,7 @@ const ProjectsSection = () => {
             Featured <span className="gradient-text">Projects</span>
           </h2>
           <p className="text-muted-foreground max-w-2xl mx-auto text-lg">
-            A showcase of my recent work, from e-commerce platforms to interactive web applications
+            A showcase of my design and development work
           </p>
         </motion.div>
 
@@ -182,7 +182,7 @@ const ProjectsSection = () => {
           className="text-center mt-12"
         >
           <Button variant="hero-outline" size="lg" asChild>
-            <a href="https://github.com" target="_blank" rel="noopener noreferrer">
+            <a href="https://github.com/subashpariyar" target="_blank" rel="noopener noreferrer">
               View All Projects
               <Github className="w-5 h-5" />
             </a>

@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { Code2, Heart, Github, Linkedin, Youtube, Mail } from 'lucide-react';
+import { Palette, Heart, Github, Linkedin, Youtube, Mail } from 'lucide-react';
 
 const quickLinks = [
   { href: '#home', label: 'Home' },
@@ -11,10 +11,10 @@ const quickLinks = [
 ];
 
 const socialLinks = [
-  { icon: Github, href: 'https://github.com', label: 'GitHub' },
-  { icon: Linkedin, href: 'https://linkedin.com', label: 'LinkedIn' },
-  { icon: Youtube, href: 'https://youtube.com', label: 'YouTube' },
-  { icon: Mail, href: 'mailto:hello@developer.com', label: 'Email' },
+  { icon: Github, href: 'https://github.com/subashpariyar', label: 'GitHub' },
+  { icon: Linkedin, href: 'https://linkedin.com/in/subashpariyar', label: 'LinkedIn' },
+  { icon: Youtube, href: 'https://youtube.com/@subashpariyar', label: 'YouTube' },
+  { icon: Mail, href: 'mailto:pariyarsubash2055@gmail.com', label: 'Email' },
 ];
 
 const Footer = () => {
@@ -35,14 +35,15 @@ const Footer = () => {
           <div>
             <a href="#home" className="flex items-center gap-2 mb-4">
               <div className="p-2 rounded-lg bg-gradient-to-br from-primary to-secondary">
-                <Code2 className="w-5 h-5 text-primary-foreground" />
+                <Palette className="w-5 h-5 text-primary-foreground" />
               </div>
               <span className="text-xl font-bold text-foreground">
-                Dev<span className="gradient-text">Portfolio</span>
+                Subash<span className="gradient-text">Pariyar</span>
               </span>
             </a>
             <p className="text-muted-foreground text-sm max-w-xs">
-              Building exceptional digital experiences with modern web technologies. Let's create something amazing together.
+              Graphic Designer & Full Stack Web Developer based in Toronto, Canada. 
+              Building exceptional digital experiences with modern technologies.
             </p>
           </div>
 
@@ -92,7 +93,7 @@ const Footer = () => {
         {/* Bottom Bar */}
         <div className="pt-8 border-t border-border flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-sm text-muted-foreground text-center sm:text-left">
-            © {currentYear} DevPortfolio. All rights reserved.
+            © {currentYear} Subash Pariyar. All rights reserved.
           </p>
           <p className="text-sm text-muted-foreground flex items-center gap-1">
             Built with <Heart className="w-4 h-4 text-destructive inline animate-pulse" /> using modern web technologies

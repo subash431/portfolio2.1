@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Menu, X, Code2 } from 'lucide-react';
+import { Menu, X, Palette } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 
 const navLinks = [
@@ -70,10 +70,10 @@ const Navbar = () => {
             whileTap={{ scale: 0.95 }}
           >
             <div className="p-2 rounded-lg bg-gradient-to-br from-primary to-secondary shadow-lg group-hover:shadow-primary/30 transition-shadow">
-              <Code2 className="w-5 h-5 text-primary-foreground" />
+              <Palette className="w-5 h-5 text-primary-foreground" />
             </div>
             <span className="text-xl font-bold text-foreground hidden sm:block">
-              Dev<span className="gradient-text">Portfolio</span>
+              Subash<span className="gradient-text">Pariyar</span>
             </span>
           </motion.a>
 

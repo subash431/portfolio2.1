@@ -10,28 +10,28 @@ const contactInfo = [
   {
     icon: Mail,
     label: 'Email',
-    value: 'hello@developer.com',
-    href: 'mailto:hello@developer.com',
+    value: 'pariyarsubash2055@gmail.com',
+    href: 'mailto:pariyarsubash2055@gmail.com',
   },
   {
     icon: Phone,
-    label: 'Phone / WhatsApp',
-    value: '+1 234 567 8900',
-    href: 'https://wa.me/12345678900',
+    label: 'Phone',
+    value: '437-669-2055',
+    href: 'tel:+14376692055',
   },
   {
     icon: MapPin,
     label: 'Location',
-    value: 'Available Worldwide',
+    value: 'Toronto, Canada',
     href: '#',
   },
 ];
 
 const socialLinks = [
-  { icon: Github, href: 'https://github.com', label: 'GitHub' },
-  { icon: Linkedin, href: 'https://linkedin.com', label: 'LinkedIn' },
-  { icon: Youtube, href: 'https://youtube.com', label: 'YouTube' },
-  { icon: MessageCircle, href: 'https://wa.me/12345678900', label: 'WhatsApp' },
+  { icon: Github, href: 'https://github.com/subashpariyar', label: 'GitHub' },
+  { icon: Linkedin, href: 'https://linkedin.com/in/subashpariyar', label: 'LinkedIn' },
+  { icon: Youtube, href: 'https://youtube.com/@subashpariyar', label: 'YouTube' },
+  { icon: MessageCircle, href: 'https://wa.me/14376692055', label: 'WhatsApp' },
 ];
 
 const ContactSection = () => {
@@ -222,7 +222,7 @@ const ContactSection = () => {
               </div>
             </div>
 
-            {/* Map or Additional Info */}
+            {/* Collaboration CTA */}
             <div className="glass-card rounded-2xl p-8 text-center">
               <div className="w-16 h-16 mx-auto mb-4 rounded-full bg-gradient-to-br from-primary to-secondary flex items-center justify-center animate-glow">
                 <MessageCircle className="w-8 h-8 text-primary-foreground" />
